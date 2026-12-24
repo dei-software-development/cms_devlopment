@@ -109,33 +109,39 @@ export class SignonformComponent implements OnDestroy {
     this.loginProcedureStart(this.login_params);
   }
 
-  loginProcedureStart(params) {
-    let myparam = {
-      method: '/login/loginProcedureStart.htm',
-      xmltojs: 'Y',
-    };
+ 
+  loginProcedureStart(params: any) {
 
-    let data = null;
-    this.subs.add = this.userservice
-      .getdata(this.login_params, myparam)
+  const myparam = {
+    method: '/login/loginProcedureStart.htm',
+    xmltojs: 'Y',
+  };
+
+   this.subs.add =
+    this.userservice
+      .postdata(this.login_params, myparam)
       .subscribe(
         (res) => {
-          data = JSON.parse(res);
-          //this.getRolefromuser(data);
+
+          const data = typeof res === 'string'
+            ? JSON.parse(res)
+            : res;
 
           this.LoginRoleServiceResult(data);
+
         },
         (err) => {
-          //if (err.originalError.status=="0"){
-          this.message = err.originalError.statusText;
-          //console.log("in error",err.originalError);
-          //}
+
+          this.message = err.error?.message ||
+                         err.statusText;
+
           this.sts = 'INA';
           this.subs.dispose();
-          return;
+
         }
-      );
-  }
+      
+  );
+}
 
   LoginRoleServiceResult(res) {
     //console.log(res);
