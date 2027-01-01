@@ -21,6 +21,7 @@ import { ProvisionalCertificateComponent } from '../reports/provisional-certific
 import { UploadApplicationNumbersComponent } from '../student/upload-application-numbers/upload-application-numbers.component';
 import { CourseevaluationComponent} from '../courseevaluation/courseevaluation.component';
 import { StudentconsentComponent } from '../student/studentconsent/studentconsent.component';
+import { AssigncoursegradeauthComponent } from '../gradelimit/assigncoursegradeauth/assigncoursegradeauth.component';
 
 
 
@@ -61,7 +62,7 @@ const routes:Routes=[
  {path:'revert_result',  component: RevertresultprocessComponent,runGuardsAndResolvers: "always"},
  {path:'course_assignment',component: AssignCoursesComponent,runGuardsAndResolvers: "always"},
  {path:"evaluation_component", component :CourseevaluationComponent,}, 
- 
+ {path:'course_gradeauth',component: AssigncoursegradeauthComponent,runGuardsAndResolvers: "always"},
  {path:'login',component:SignonformComponent},
  
 ],         

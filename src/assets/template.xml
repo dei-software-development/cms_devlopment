@@ -1041,7 +1041,7 @@
 </components>
 </t1>
 
-<t1 name="Pre-Dissertation">
+<t1 name="Pre-Dissertation for Summer Term">
 <total>200</total>
 <components>
 <component group="G1" compName="E13" fullName="Research Problem and Objectives " numberOfComponents="1" maxMarks="50" weightage="100" rule="BT1" >
@@ -1083,7 +1083,65 @@
 </components>
 </t1>
 
-
+<t1 name="Pre-Dissertation for Semester Mode">
+<total>150</total>
+<components>
+<component group="G1" compName="PS1" fullName="Presentation I" numberOfComponents="1" maxMarks="30" weightage="100" rule="BT1" >
+<group>G1</group>
+<compName>PS1</compName>
+<fullName>Presentation I</fullName>
+<numberOfComponents>1</numberOfComponents>
+<maxMarks>30</maxMarks>
+<weightage>100</weightage>
+<rule>BT1</rule>
+</component>
+<component group="G2" compName="PS2" fullName="Presentation II" numberOfComponents="1" maxMarks="30" weightage="100" rule="BT1">
+<group>G2</group>
+<compName>PS2</compName>
+<fullName>Presentation II</fullName>
+<numberOfComponents>1</numberOfComponents>
+<maxMarks>30</maxMarks>
+<weightage>100</weightage>
+<rule>BT1</rule>
+</component>
+<component group="G3" compName="PS3" fullName="Presentation III" numberOfComponents="1" maxMarks="30" weightage="100" rule="BT1">
+<group>G3</group>
+<compName>PS3</compName>
+<fullName>Presentation III</fullName>
+<numberOfComponents>1</numberOfComponents>
+<maxMarks>30</maxMarks>
+<weightage>100</weightage>
+<rule>BT1</rule>
+</component>
+<component group="RPT" compName="RPT" fullName="Pre-Dissertation Report" numberOfComponents="1" maxMarks="30" weightage="100" rule="BT1">
+<group>G4</group>
+<compName>RPT</compName>
+<fullName>Pre-Dissertation Report</fullName>
+<numberOfComponents>1</numberOfComponents>
+<maxMarks>30</maxMarks>
+<weightage>100</weightage>
+<rule>BT1</rule>
+</component>
+<component group="DS" compName="DSC" fullName="Overall Participation in Discussion" numberOfComponents="1" maxMarks="10" weightage="100" rule="BT1">
+<group>G5</group>
+<compName>DSC</compName>
+<fullName>Overall Participation in Discussion</fullName>
+<numberOfComponents>1</numberOfComponents>
+<maxMarks>10</maxMarks>
+<weightage>100</weightage>
+<rule>BT1</rule>
+</component>
+<component group="ATT" compName="ATT" fullName="Attendance" numberOfComponents="1" maxMarks="20" weightage="100" rule="BT1">
+<group>G6</group>
+<compName>ATT</compName>
+<fullName>Attendance</fullName>
+<numberOfComponents>1</numberOfComponents>
+<maxMarks>20</maxMarks>
+<weightage>100</weightage>
+<rule>BT1</rule>
+</component>
+</components>
+</t1>
 </template>
 
 	
